@@ -1,0 +1,20 @@
+name = "telegram-game-bot"
+type = "javascript"
+account_id = "YOUR_ACCOUNT_ID"
+workers_dev = true
+route = ""
+zone_id = ""
+
+[env.production]
+name = "telegram-game-bot-prod"
+vars = { TELEGRAM_TOKEN = "YOUR_BOT_TOKEN" }
+
+[[d1_databases]]
+binding = "DB"
+database_name = "telegram-game-bot-db"
+database_id = "YOUR_DATABASE_ID"
+
+[env.production.d1_databases]
+binding = "DB"
+database_name = "telegram-game-bot-db"
+database_id = "YOUR_DATABASE_ID"

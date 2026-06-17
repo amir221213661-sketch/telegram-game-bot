@@ -1,0 +1,17 @@
+{
+  "name": "telegram-game-bot",
+  "version": "1.0.0",
+  "description": "Telegram Game Bot with Jobs, Bank, Shop, and Theft System",
+  "main": "telegram-bot.js",
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  },
+  "scripts": {
+    "start": "wrangler dev",
+    "deploy": "wrangler publish",
+    "deploy-prod": "wrangler publish --env production",
+    "init-db": "wrangler d1 create telegram-game-bot-db"
+  }
+}
